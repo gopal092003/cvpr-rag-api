@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+faiss-cpu
+sentence-transformers
+PyMuPDF
+groq
+python-dotenv
+numpy
+pydantic
+pytest
